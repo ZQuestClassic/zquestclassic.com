@@ -1,26 +1,26 @@
 {
   "channel": "2.55",
-  "tagName": "2.55.18",
+  "tagName": "2.55.19",
   "assets": [
     {
-      "name": "2.55.18-linux.tar.gz",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.18/2.55.18-linux.tar.gz",
-      "size": 29272667
+      "name": "2.55.19-linux-aarch64.tar.gz",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-linux-aarch64.tar.gz",
+      "size": 27212366
     },
     {
-      "name": "2.55.18-mac.dmg",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.18/2.55.18-mac.dmg",
-      "size": 29153106
+      "name": "2.55.19-linux-x64.tar.gz",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-linux-x64.tar.gz",
+      "size": 27829945
     },
     {
-      "name": "2.55.18-windows-x64.zip",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.18/2.55.18-windows-x64.zip",
-      "size": 28046098
+      "name": "2.55.19-mac-universal.dmg",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-mac-universal.dmg",
+      "size": 30332901
     },
     {
-      "name": "2.55.18-windows-x86.zip",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.18/2.55.18-windows-x86.zip",
-      "size": 26735485
+      "name": "2.55.19-windows-x86.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x86.zip",
+      "size": 27031332
     }
   ]
 }
