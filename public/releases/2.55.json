@@ -18,6 +18,16 @@
       "size": 30332901
     },
     {
+      "name": "2.55.19-windows-arm64.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-arm64.zip",
+      "size": 28345535
+    },
+    {
+      "name": "2.55.19-windows-x64.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x64.zip",
+      "size": 28280557
+    },
+    {
       "name": "2.55.19-windows-x86.zip",
       "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x86.zip",
       "size": 27031332

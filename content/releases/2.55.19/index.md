@@ -18,6 +18,16 @@ assets:
     platform: mac
     size: 30332901
 
+  - url: "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-arm64.zip"
+    name: "2.55.19-windows-arm64.zip"
+    platform: windows-arm64
+    size: 28345535
+
+  - url: "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x64.zip"
+    name: "2.55.19-windows-x64.zip"
+    platform: windows-x64
+    size: 28280557
+
   - url: "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/2.55.19/2.55.19-windows-x86.zip"
     name: "2.55.19-windows-x86.zip"
     platform: windows-win32
