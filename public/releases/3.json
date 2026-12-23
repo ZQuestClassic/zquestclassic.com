@@ -1,36 +1,36 @@
 {
   "channel": "3",
-  "tagName": "3.0.0-prerelease.246+2026-12-20",
+  "tagName": "3.0.0-prerelease.247+2026-12-23",
   "assets": [
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-linux-aarch64.tar.gz",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-linux-aarch64.tar.gz",
-      "size": 34300720
+      "name": "3.0.0-prerelease.247+2026-12-23-linux-aarch64.tar.gz",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-linux-aarch64.tar.gz",
+      "size": 34303108
     },
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-linux-x64.tar.gz",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-linux-x64.tar.gz",
-      "size": 35099712
+      "name": "3.0.0-prerelease.247+2026-12-23-linux-x64.tar.gz",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-linux-x64.tar.gz",
+      "size": 35100261
     },
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-mac-universal.dmg",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-mac-universal.dmg",
-      "size": 41047552
+      "name": "3.0.0-prerelease.247+2026-12-23-mac-universal.dmg",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-mac-universal.dmg",
+      "size": 41046980
     },
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-windows-arm64.zip",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-windows-arm64.zip",
-      "size": 37093564
+      "name": "3.0.0-prerelease.247+2026-12-23-windows-arm64.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-windows-arm64.zip",
+      "size": 37098962
     },
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-windows-x64.zip",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-windows-x64.zip",
-      "size": 36617253
+      "name": "3.0.0-prerelease.247+2026-12-23-windows-x64.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-windows-x64.zip",
+      "size": 36623067
     },
     {
-      "name": "3.0.0-prerelease.246+2026-12-20-windows-x86.zip",
-      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.246%2B2026-12-20/3.0.0-prerelease.246%2B2026-12-20-windows-x86.zip",
-      "size": 34668239
+      "name": "3.0.0-prerelease.247+2026-12-23-windows-x86.zip",
+      "url": "https://github.com/ZQuestClassic/ZQuestClassic/releases/download/3.0.0-prerelease.247%2B2026-12-23/3.0.0-prerelease.247%2B2026-12-23-windows-x86.zip",
+      "size": 34673810
     }
   ]
 }
